@@ -1,0 +1,14 @@
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\bin\Debug\net10.0\MeuProjeto.exe
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\bin\Debug\net10.0\MeuProjeto.deps.json
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\bin\Debug\net10.0\MeuProjeto.runtimeconfig.json
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\bin\Debug\net10.0\MeuProjeto.dll
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\bin\Debug\net10.0\MeuProjeto.pdb
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.AssemblyInfoInputs.cache
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.AssemblyInfo.cs
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.csproj.CoreCompileInputs.cache
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.dll
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\refint\MeuProjeto.dll
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.pdb
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.genruntimeconfig.cache
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\ref\MeuProjeto.dll
