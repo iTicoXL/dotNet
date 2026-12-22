@@ -12,3 +12,4 @@ C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\refin
 C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.pdb
 C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.genruntimeconfig.cache
 C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\ref\MeuProjeto.dll
+C:\Users\thiago.freitas\Downloads\testeDotNet\MeuProjeto\obj\Debug\net10.0\MeuProjeto.sourcelink.json
